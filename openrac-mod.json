@@ -1,0 +1,301 @@
+{
+  "format": 2,
+  "id": "going-commando-cheats",
+  "name": "Going Commando — Cheats",
+  "version": "1.3.5",
+  "description": "Infinite jumps, flight, faster swimming and running, wall-only noclip, and in-game toggle notifications.",
+  "type": "native",
+  "api": "1.42",
+  "games": {
+    "rac2": [
+      "pal",
+      "ntsc",
+      "ntsc2"
+    ]
+  },
+  "multiplayer": "solo",
+  "load": {
+    "after": [
+      "going-commando-clavier-souris"
+    ]
+  },
+  "hooks": [
+    "rac2.player.update",
+    "rac2.player.approach_speed",
+    "rac2.weapon.take_ammo",
+    "rac2.player.take_damage",
+    "rac2.bolt.collect",
+    "rac2.arena.prize",
+    "rac2.level.load",
+    "rac2.planet.unlock",
+    "rac2.moby.box_breaker_pickup.update"
+  ],
+  "settings": [
+    {
+      "key": "ignore_missed_space_rings",
+      "name": "Ignore Missed Space Rings",
+      "type": "bool",
+      "default": true,
+      "description": "Keeps the missed-ring counter at zero on Feltzin System, Hrugis Cloud and Gorn."
+    },
+    {
+      "key": "infinite_race_boost",
+      "name": "Unlimited Hoverbike Boost",
+      "type": "bool",
+      "default": true,
+      "description": "Keeps three boost charges during the Barlow and Joba races."
+    },
+    {
+      "key": "infinite_jump",
+      "name": "Infinite Jumps",
+      "type": "bool",
+      "default": true,
+      "description": "Hold jump to keep bouncing in midair."
+    },
+    {
+      "key": "air_boost",
+      "name": "Air Jump Strength",
+      "type": "float",
+      "default": 11,
+      "min": 7,
+      "max": 18,
+      "step": 0.5
+    },
+    {
+      "key": "run_speed",
+      "name": "Run Speed Multiplier",
+      "type": "float",
+      "default": 1.5,
+      "min": 1,
+      "max": 2.5,
+      "step": 0.1
+    },
+    {
+      "key": "swim_speed",
+      "name": "Swim Speed Multiplier",
+      "type": "float",
+      "default": 1,
+      "min": 1,
+      "max": 3,
+      "step": 0.1,
+      "description": "Swim faster at the surface and underwater, including with the Hydro-Pack."
+    },
+    {
+      "key": "infinite_ammo",
+      "name": "Infinite Ammo",
+      "type": "bool",
+      "default": true,
+      "description": "Shots cost no ammo. An owned weapon receives one round when empty."
+    },
+    {
+      "key": "damage_shield",
+      "name": "Damage Protection",
+      "type": "bool",
+      "default": false,
+      "description": "Protects Nanotech from ordinary damage. Fatal falls are still possible."
+    },
+    {
+      "key": "bolt_multiplier",
+      "name": "Bolt Multiplier",
+      "type": "int",
+      "default": 1,
+      "min": 1,
+      "max": 20,
+      "description": "Multiplies bolt pickups and prizes from arena challenges and hoverbike races."
+    },
+    {
+      "key": "tabora_crystals",
+      "name": "Set Tabora Crystals",
+      "type": "int",
+      "default": -1,
+      "min": -1,
+      "max": 9999,
+      "description": "Sets your Tabora crystal total once during play, then resets to -1. Use 0 to empty the counter."
+    },
+    {
+      "key": "grelbin_moonstones",
+      "name": "Set Grelbin Moonstones",
+      "type": "int",
+      "default": -1,
+      "min": -1,
+      "max": 9999,
+      "description": "Sets your Grelbin moonstone total once during play, then resets to -1. Use 0 to empty the counter."
+    },
+    {
+      "key": "slow_fall",
+      "name": "Slow Fall",
+      "type": "bool",
+      "default": false
+    },
+    {
+      "key": "fly",
+      "name": "Flight Mode",
+      "type": "bool",
+      "default": false,
+      "description": "Jump, then hold jump to ascend. Use the configured descend key or L3 to descend."
+    },
+    {
+      "key": "fly_speed",
+      "name": "Flight Speed",
+      "type": "float",
+      "default": 1.0,
+      "min": 0.25,
+      "max": 5.0,
+      "step": 0.25,
+      "description": "Scales horizontal movement, ascent and descent in Flight Mode."
+    },
+    {
+      "key": "noclip",
+      "name": "Wall-Only Noclip",
+      "type": "bool",
+      "default": false,
+      "description": "Walk into a wall to pass through it. Floors and ceilings still have collision."
+    },
+    {
+      "key": "toggle_all",
+      "name": "Pause or Resume All Cheats",
+      "type": "keybind",
+      "default": "Numpad0",
+      "binds": 1,
+      "group": "Toggle Key"
+    },
+    {
+      "key": "toggle_jump",
+      "name": "Toggle Infinite Jumps",
+      "type": "keybind",
+      "default": "Numpad1",
+      "binds": 1,
+      "group": "Toggle Key"
+    },
+    {
+      "key": "toggle_run",
+      "name": "Toggle Run Speed",
+      "type": "keybind",
+      "default": "Numpad2",
+      "binds": 1,
+      "group": "Toggle Key"
+    },
+    {
+      "key": "toggle_ammo",
+      "name": "Toggle Infinite Ammo",
+      "type": "keybind",
+      "default": "Numpad3",
+      "binds": 1,
+      "group": "Toggle Key"
+    },
+    {
+      "key": "toggle_shield",
+      "name": "Toggle Damage Protection",
+      "type": "keybind",
+      "default": "Numpad4",
+      "binds": 1,
+      "group": "Toggle Key"
+    },
+    {
+      "key": "toggle_bolts",
+      "name": "Toggle Bolt Multiplier",
+      "type": "keybind",
+      "default": "Numpad5",
+      "binds": 1,
+      "group": "Toggle Key"
+    },
+    {
+      "key": "toggle_slow_fall",
+      "name": "Toggle Slow Fall",
+      "type": "keybind",
+      "default": "Numpad6",
+      "binds": 1,
+      "group": "Toggle Key"
+    },
+    {
+      "key": "toggle_swim",
+      "name": "Toggle Swim Speed",
+      "type": "keybind",
+      "default": "Numpad7",
+      "binds": 1,
+      "group": "Toggle Key"
+    },
+    {
+      "key": "toggle_fly",
+      "name": "Toggle Flight Mode",
+      "type": "keybind",
+      "default": "Numpad8",
+      "binds": 1,
+      "group": "Toggle Key"
+    },
+    {
+      "key": "fly_down",
+      "name": "Descend in Flight",
+      "type": "keybind",
+      "default": "KeyC",
+      "binds": 1,
+      "group": "Toggle Key"
+    },
+    {
+      "key": "toggle_noclip",
+      "name": "Toggle Wall-Only Noclip",
+      "type": "keybind",
+      "default": "Numpad9",
+      "binds": 1,
+      "group": "Toggle Key"
+    },
+    {
+      "key": "rematch_boss",
+      "name": "Rematch Boss Now",
+      "type": "keybind",
+      "default": "NumpadAdd",
+      "binds": 1,
+      "group": "Boss Rematch",
+      "description": "Reloads the planet you are on with its boss back (Oozla, Endako, Siberius, Snivelak). Adapted from Encore by glawks (GPL-3.0)."
+    },
+    {
+      "key": "next_boss",
+      "name": "Next Boss on This Planet",
+      "type": "keybind",
+      "default": "NumpadSubtract",
+      "binds": 1,
+      "group": "Boss Rematch",
+      "description": "On Oozla, chooses which Swamp Monster the next rematch brings back."
+    }
+  ],
+  "presets": [
+    {
+      "id": "classique",
+      "name": "Classic",
+      "values": {
+        "infinite_jump": false,
+        "run_speed": 1,
+        "swim_speed": 1,
+        "infinite_ammo": false,
+        "infinite_race_boost": false,
+        "ignore_missed_space_rings": false,
+        "damage_shield": false,
+        "bolt_multiplier": 1,
+        "slow_fall": false,
+        "fly": false,
+        "noclip": false
+      }
+    },
+    {
+      "id": "tout_activer",
+      "name": "Enable All",
+      "values": {
+        "infinite_jump": true,
+        "air_boost": 13,
+        "run_speed": 2,
+        "swim_speed": 2,
+        "infinite_ammo": true,
+        "infinite_race_boost": true,
+        "ignore_missed_space_rings": true,
+        "damage_shield": true,
+        "bolt_multiplier": 5,
+        "slow_fall": true,
+        "fly": true,
+        "noclip": true
+      }
+    }
+  ],
+  "plugin": {
+    "windows-x86_64": "lib/windows-x86_64/going_commando_cheats.dll"
+  }
+}
